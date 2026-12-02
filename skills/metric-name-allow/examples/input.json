@@ -1,0 +1,11 @@
+{
+  "schema": [
+    "invoice_total",
+    "invoice_errors",
+    "invoice_latency"
+  ],
+  "used": [
+    "invoice_total",
+    "invoice_errors"
+  ]
+}
